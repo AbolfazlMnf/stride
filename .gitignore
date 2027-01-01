@@ -1,0 +1,11 @@
+/node_modules/
+/.next/
+/out/
+/coverage/
+/src/generated/prisma/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.vercel/
