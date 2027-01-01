@@ -1,0 +1,123 @@
+{
+  "id": "1:125",
+  "name": "AERO 01 / lifestyle",
+  "type": "FRAME",
+  "visible": true,
+  "locked": false,
+  "x": 1920,
+  "y": 640,
+  "width": 480,
+  "height": 600,
+  "rotation": 0,
+  "opacity": 1,
+  "blendMode": "PASS_THROUGH",
+  "absoluteBoundingBox": {
+    "x": 1920,
+    "y": 640,
+    "width": 480,
+    "height": 600
+  },
+  "absoluteRenderBounds": {
+    "x": 1920,
+    "y": 640,
+    "width": 480,
+    "height": 600
+  },
+  "relativeTransform": [
+    [
+      1,
+      0,
+      1920
+    ],
+    [
+      0,
+      1,
+      640
+    ]
+  ],
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "layoutMode": "NONE",
+  "layoutWrap": "NO_WRAP",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "layoutPositioning": "AUTO",
+  "layoutAlign": "INHERIT",
+  "layoutGrow": 0,
+  "primaryAxisSizingMode": "AUTO",
+  "counterAxisSizingMode": "FIXED",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "counterAxisAlignContent": "AUTO",
+  "itemSpacing": 0,
+  "counterAxisSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "minWidth": null,
+  "maxWidth": null,
+  "minHeight": null,
+  "maxHeight": null,
+  "clipsContent": true,
+  "cornerRadius": 0,
+  "topLeftRadius": 0,
+  "topRightRadius": 0,
+  "bottomLeftRadius": 0,
+  "bottomRightRadius": 0,
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "strokeTopWeight": 1,
+  "strokeBottomWeight": 1,
+  "strokeLeftWeight": 1,
+  "strokeRightWeight": 1,
+  "strokes": [],
+  "fills": [
+    {
+      "type": "IMAGE",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "scaleMode": "FILL",
+      "scalingFactor": 0.5,
+      "rotation": 0,
+      "filters": {
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "temperature": 0,
+        "tint": 0,
+        "highlights": 0,
+        "shadows": 0
+      },
+      "imageTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "imageHash": "fb922a10e5e8ccfb4d8e66fc0815c17e3fd5b574"
+    }
+  ],
+  "effects": [],
+  "layoutGrids": [],
+  "fillStyleId": "",
+  "strokeStyleId": "",
+  "effectStyleId": "",
+  "gridStyleId": "",
+  "boundVariables": {},
+  "explicitVariableModes": {},
+  "resolvedVariableModes": {},
+  "componentPropertyReferences": null,
+  "reactions": [],
+  "exportSettings": [],
+  "children": []
+}

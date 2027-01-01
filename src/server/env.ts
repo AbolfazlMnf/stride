@@ -4,6 +4,7 @@ import { z } from "zod";
 const envSchemas = {
   DATABASE_URL: z.url({ protocol: /^postgres(ql)?$/ }),
   AUTH_SECRET: z.string().min(32),
+  BLOB_READ_WRITE_TOKEN: z.string().min(1),
 };
 
 export function requireServerEnv(name: keyof typeof envSchemas) {

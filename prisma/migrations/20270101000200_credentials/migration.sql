@@ -1,0 +1,8 @@
+BEGIN;
+ALTER TABLE "User" ADD COLUMN "passwordHash" TEXT;
+CREATE TABLE "AuthAttempt" (
+    "key" TEXT NOT NULL PRIMARY KEY,
+    "window" TIMESTAMP(3) NOT NULL,
+    "count" INTEGER NOT NULL
+);
+COMMIT;

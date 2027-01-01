@@ -1,0 +1,123 @@
+{
+  "id": "1:124",
+  "name": "NIGHT SHIFT / catalog",
+  "type": "FRAME",
+  "visible": true,
+  "locked": false,
+  "x": 1400,
+  "y": 640,
+  "width": 480,
+  "height": 380,
+  "rotation": 0,
+  "opacity": 1,
+  "blendMode": "PASS_THROUGH",
+  "absoluteBoundingBox": {
+    "x": 1400,
+    "y": 640,
+    "width": 480,
+    "height": 380
+  },
+  "absoluteRenderBounds": {
+    "x": 1400,
+    "y": 640,
+    "width": 480,
+    "height": 380
+  },
+  "relativeTransform": [
+    [
+      1,
+      0,
+      1400
+    ],
+    [
+      0,
+      1,
+      640
+    ]
+  ],
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "layoutMode": "NONE",
+  "layoutWrap": "NO_WRAP",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "layoutPositioning": "AUTO",
+  "layoutAlign": "INHERIT",
+  "layoutGrow": 0,
+  "primaryAxisSizingMode": "AUTO",
+  "counterAxisSizingMode": "FIXED",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "MIN",
+  "counterAxisAlignContent": "AUTO",
+  "itemSpacing": 0,
+  "counterAxisSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "minWidth": null,
+  "maxWidth": null,
+  "minHeight": null,
+  "maxHeight": null,
+  "clipsContent": true,
+  "cornerRadius": 0,
+  "topLeftRadius": 0,
+  "topRightRadius": 0,
+  "bottomLeftRadius": 0,
+  "bottomRightRadius": 0,
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "strokeTopWeight": 1,
+  "strokeBottomWeight": 1,
+  "strokeLeftWeight": 1,
+  "strokeRightWeight": 1,
+  "strokes": [],
+  "fills": [
+    {
+      "type": "IMAGE",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "scaleMode": "FILL",
+      "scalingFactor": 0.5,
+      "rotation": 0,
+      "filters": {
+        "exposure": 0,
+        "contrast": 0,
+        "saturation": 0,
+        "temperature": 0,
+        "tint": 0,
+        "highlights": 0,
+        "shadows": 0
+      },
+      "imageTransform": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "imageHash": "2c38cd1ac5a6ee05f4602e0d9f33853524c93f87"
+    }
+  ],
+  "effects": [],
+  "layoutGrids": [],
+  "fillStyleId": "",
+  "strokeStyleId": "",
+  "effectStyleId": "",
+  "gridStyleId": "",
+  "boundVariables": {},
+  "explicitVariableModes": {},
+  "resolvedVariableModes": {},
+  "componentPropertyReferences": null,
+  "reactions": [],
+  "exportSettings": [],
+  "children": []
+}

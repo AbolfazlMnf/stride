@@ -28,6 +28,8 @@ enum OrderStatus {
 }
 
 model User {
+  phone          String?
+  passwordHash  String?
   id            String         @id @default(cuid())
   name          String?
   email         String?        @unique
@@ -40,6 +42,12 @@ model User {
   orders        Order[]
   addresses     Address[]
   wishlist      WishlistItem[]
+}
+
+model AuthAttempt {
+  key    String   @id
+  window DateTime
+  count  Int
 }
 
 model Account {

@@ -1,0 +1,390 @@
+[
+  {
+    "hash": "707a4196e0e0aec9e61c34e0a2eeb1aadd6e6006",
+    "file": "assets/707a4196e0e0aec9e61c34e0a2eeb1aadd6e6006.png",
+    "size": {
+      "width": 1280,
+      "height": 1024
+    },
+    "references": [
+      {
+        "id": "1:2",
+        "name": "AERO 01 / campaign",
+        "path": "01 — Foundations & assets/AERO 01 / campaign",
+        "property": "fills"
+      },
+      {
+        "id": "3:30",
+        "name": "Hero campaign / AERO 01",
+        "path": "02 — Storefront/Homepage / Desktop/Campaign hero/Hero campaign / AERO 01",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1455;4:1448",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Desktop/Content/Product row/Product / AERO 01 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1462;4:1448",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / AERO 01 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1469;4:1448",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / AERO 01 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:153",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product layout/Product gallery/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:156",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product layout/Product gallery/More views/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1476;4:1448",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product row/Product / AERO 01 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:235",
+        "name": "Product photography",
+        "path": "02 — Storefront/Cart / Desktop/Content/Commerce layout/Bag contents/Bag item/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:489",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Desktop/Content/Account layout/Account content/Product row/Product / AERO 01/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:591",
+        "name": "Hero campaign / AERO 01",
+        "path": "02 — Storefront/Homepage / Mobile/Campaign hero/Hero campaign / AERO 01",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1731;4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Mobile/Content/Product row/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1738;4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1745;4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:713",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product layout/Product gallery/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:716",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product layout/Product gallery/More views/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1752;4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product row/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:795",
+        "name": "Product photography",
+        "path": "02 — Storefront/Cart / Mobile/Content/Commerce layout/Bag contents/Bag item/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1759;4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Mobile/Content/Account layout/Account content/Product row/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1448",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / AERO 01 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1724",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / AERO 01 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:365",
+        "name": "Product photography",
+        "path": "03 — Admin/Edit product / Desktop/Admin shell/Workspace content/Product editor/Media & status/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:846",
+        "name": "Product photography",
+        "path": "03 — Admin/Edit product / Mobile/Admin shell/Workspace content/Product editor/Media & status/Product photography",
+        "property": "fills"
+      }
+    ]
+  },
+  {
+    "hash": "2c38cd1ac5a6ee05f4602e0d9f33853524c93f87",
+    "file": "assets/2c38cd1ac5a6ee05f4602e0d9f33853524c93f87.png",
+    "size": {
+      "width": 1280,
+      "height": 1024
+    },
+    "references": [
+      {
+        "id": "1:124",
+        "name": "NIGHT SHIFT / catalog",
+        "path": "01 — Foundations & assets/NIGHT SHIFT / catalog",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1527;4:1520",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Desktop/Content/Product row/Product / NIGHT SHIFT / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1534;4:1520",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / NIGHT SHIFT / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1541;4:1520",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / NIGHT SHIFT / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1548;4:1520",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product row/Product / NIGHT SHIFT / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:503",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Desktop/Content/Account layout/Account content/Product row/Product / NIGHT SHIFT/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1817;4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Mobile/Content/Product row/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1824;4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1831;4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1838;4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product row/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1845;4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Mobile/Content/Account layout/Account content/Product row/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1520",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / NIGHT SHIFT / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1810",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / NIGHT SHIFT / 169/Product photography",
+        "property": "fills"
+      }
+    ]
+  },
+  {
+    "hash": "fb922a10e5e8ccfb4d8e66fc0815c17e3fd5b574",
+    "file": "assets/fb922a10e5e8ccfb4d8e66fc0815c17e3fd5b574.png",
+    "size": {
+      "width": 1024,
+      "height": 1280
+    },
+    "references": [
+      {
+        "id": "1:125",
+        "name": "AERO 01 / lifestyle",
+        "path": "01 — Foundations & assets/AERO 01 / lifestyle",
+        "property": "fills"
+      },
+      {
+        "id": "3:61",
+        "name": "Editorial / city movement",
+        "path": "02 — Storefront/Homepage / Desktop/Lifestyle feature/Editorial / city movement",
+        "property": "fills"
+      },
+      {
+        "id": "3:155",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product layout/Product gallery/More views/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:358",
+        "name": "Lifestyle image",
+        "path": "02 — Storefront/Login / Desktop/Content/Authentication/Lifestyle image",
+        "property": "fills"
+      },
+      {
+        "id": "3:392",
+        "name": "Lifestyle image",
+        "path": "02 — Storefront/Registration / Desktop/Content/Authentication/Lifestyle image",
+        "property": "fills"
+      },
+      {
+        "id": "3:623",
+        "name": "Editorial / city movement",
+        "path": "02 — Storefront/Homepage / Mobile/Lifestyle feature/Editorial / city movement",
+        "property": "fills"
+      },
+      {
+        "id": "3:715",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product layout/Product gallery/More views/Product photography",
+        "property": "fills"
+      }
+    ]
+  },
+  {
+    "hash": "5a471fb5e8df21cfef934d1ba16f420850429ce6",
+    "file": "assets/5a471fb5e8df21cfef934d1ba16f420850429ce6.png",
+    "size": {
+      "width": 1280,
+      "height": 1024
+    },
+    "references": [
+      {
+        "id": "1:126",
+        "name": "TERRAIN 02 / catalog",
+        "path": "01 — Foundations & assets/TERRAIN 02 / catalog",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1491;4:1484",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Desktop/Content/Product row/Product / TERRAIN 02 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1498;4:1484",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / TERRAIN 02 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1505;4:1484",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Desktop/Content/Product row/Product / TERRAIN 02 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1512;4:1484",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Desktop/Content/Product row/Product / TERRAIN 02 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:243",
+        "name": "Product photography",
+        "path": "02 — Storefront/Cart / Desktop/Content/Commerce layout/Bag contents/Bag item/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:496",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Desktop/Content/Account layout/Account content/Product row/Product / TERRAIN 02/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1774;4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Homepage / Mobile/Content/Product row/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1781;4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1788;4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product listing / Mobile/Content/Product row/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1795;4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product details / Mobile/Content/Product row/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "3:803",
+        "name": "Product photography",
+        "path": "02 — Storefront/Cart / Mobile/Content/Commerce layout/Bag contents/Bag item/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "I4:1802;4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Wishlist / Mobile/Content/Account layout/Account content/Product row/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1484",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / TERRAIN 02 / 440/Product photography",
+        "property": "fills"
+      },
+      {
+        "id": "4:1767",
+        "name": "Product photography",
+        "path": "02 — Storefront/Product / TERRAIN 02 / 169/Product photography",
+        "property": "fills"
+      }
+    ]
+  }
+]

@@ -1,0 +1,291 @@
+{
+  "id": "4:1648",
+  "name": "Announcement / 390",
+  "type": "COMPONENT",
+  "visible": true,
+  "locked": false,
+  "x": 7000,
+  "y": 2285,
+  "width": 390,
+  "height": 32,
+  "rotation": 0,
+  "opacity": 1,
+  "blendMode": "PASS_THROUGH",
+  "absoluteBoundingBox": {
+    "x": 7000,
+    "y": 2285,
+    "width": 390,
+    "height": 32
+  },
+  "absoluteRenderBounds": {
+    "x": 7000,
+    "y": 2285,
+    "width": 390,
+    "height": 32
+  },
+  "relativeTransform": [
+    [
+      1,
+      0,
+      7000
+    ],
+    [
+      0,
+      1,
+      2285
+    ]
+  ],
+  "constraints": {
+    "horizontal": "MIN",
+    "vertical": "MIN"
+  },
+  "layoutMode": "HORIZONTAL",
+  "layoutWrap": "NO_WRAP",
+  "layoutSizingHorizontal": "FIXED",
+  "layoutSizingVertical": "FIXED",
+  "layoutPositioning": "AUTO",
+  "layoutAlign": "INHERIT",
+  "layoutGrow": 0,
+  "primaryAxisSizingMode": "FIXED",
+  "counterAxisSizingMode": "FIXED",
+  "primaryAxisAlignItems": "CENTER",
+  "counterAxisAlignItems": "CENTER",
+  "counterAxisAlignContent": "AUTO",
+  "itemSpacing": 8,
+  "counterAxisSpacing": 0,
+  "paddingTop": 0,
+  "paddingRight": 0,
+  "paddingBottom": 0,
+  "paddingLeft": 0,
+  "minWidth": null,
+  "maxWidth": null,
+  "minHeight": null,
+  "maxHeight": null,
+  "clipsContent": true,
+  "cornerRadius": 0,
+  "topLeftRadius": 0,
+  "topRightRadius": 0,
+  "bottomLeftRadius": 0,
+  "bottomRightRadius": 0,
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "strokeTopWeight": 1,
+  "strokeBottomWeight": 1,
+  "strokeLeftWeight": 1,
+  "strokeRightWeight": 1,
+  "strokes": [],
+  "fills": [
+    {
+      "type": "SOLID",
+      "visible": true,
+      "opacity": 1,
+      "blendMode": "NORMAL",
+      "color": {
+        "r": 0.09019608050584793,
+        "g": 0.09019608050584793,
+        "b": 0.08235294371843338
+      },
+      "boundVariables": {
+        "color": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:1:5"
+        }
+      }
+    }
+  ],
+  "effects": [],
+  "layoutGrids": [],
+  "fillStyleId": "",
+  "strokeStyleId": "",
+  "effectStyleId": "",
+  "gridStyleId": "",
+  "boundVariables": {
+    "itemSpacing": {
+      "type": "VARIABLE_ALIAS",
+      "id": "VariableID:1:14"
+    },
+    "fills": [
+      {
+        "type": "VARIABLE_ALIAS",
+        "id": "VariableID:1:5"
+      }
+    ]
+  },
+  "explicitVariableModes": {},
+  "resolvedVariableModes": {
+    "VariableCollectionId:1:3": "1:0"
+  },
+  "componentPropertyReferences": {},
+  "componentPropertyDefinitions": {},
+  "variantProperties": null,
+  "description": "Reusable STRIDE storefront Announcement",
+  "key": "5fb8c6eb3c8fe83281546b010739443db7faec97",
+  "reactions": [],
+  "exportSettings": [],
+  "children": [
+    {
+      "id": "4:1647",
+      "name": "FREE SHIPPING ON ORDERS OVER $150",
+      "type": "TEXT",
+      "visible": true,
+      "locked": false,
+      "x": 89.5,
+      "y": 9.5,
+      "width": 211,
+      "height": 13,
+      "rotation": 0,
+      "opacity": 1,
+      "blendMode": "PASS_THROUGH",
+      "absoluteBoundingBox": {
+        "x": 7089.5,
+        "y": 2294.5,
+        "width": 211,
+        "height": 13
+      },
+      "absoluteRenderBounds": {
+        "x": 7090.2890625,
+        "y": 2296.5,
+        "width": 209.1171875,
+        "height": 10
+      },
+      "relativeTransform": [
+        [
+          1,
+          0,
+          89.5
+        ],
+        [
+          0,
+          1,
+          9.5
+        ]
+      ],
+      "constraints": {
+        "horizontal": "MIN",
+        "vertical": "MIN"
+      },
+      "layoutSizingHorizontal": "HUG",
+      "layoutSizingVertical": "HUG",
+      "layoutPositioning": "AUTO",
+      "layoutAlign": "INHERIT",
+      "layoutGrow": 0,
+      "minWidth": null,
+      "maxWidth": null,
+      "minHeight": null,
+      "maxHeight": null,
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokes": [],
+      "fills": [
+        {
+          "type": "SOLID",
+          "visible": true,
+          "opacity": 1,
+          "blendMode": "NORMAL",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1
+          },
+          "boundVariables": {
+            "color": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:1:7"
+            }
+          }
+        }
+      ],
+      "effects": [],
+      "fillStyleId": "",
+      "strokeStyleId": "",
+      "effectStyleId": "",
+      "textStyleId": "S:2f6943bece38d0f6e6d544220311512996c0b7c3,",
+      "boundVariables": {
+        "fills": [
+          {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:1:7"
+          }
+        ]
+      },
+      "explicitVariableModes": {},
+      "resolvedVariableModes": {
+        "VariableCollectionId:1:3": "1:0"
+      },
+      "characters": "FREE SHIPPING ON ORDERS OVER $150",
+      "fontName": {
+        "family": "Inter",
+        "style": "Semi Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 600
+        }
+      },
+      "fontSize": 11,
+      "fontWeight": 600,
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "textAlignHorizontal": "LEFT",
+      "textAlignVertical": "TOP",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "paragraphSpacing": 0,
+      "paragraphIndent": 0,
+      "componentPropertyReferences": {},
+      "reactions": [],
+      "exportSettings": [],
+      "textSegments": [
+        {
+          "characters": "FREE SHIPPING ON ORDERS OVER $150",
+          "start": 0,
+          "end": 33,
+          "fontSize": 11,
+          "fontName": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "variationSettings": {
+              "slnt": 0,
+              "wght": 600
+            }
+          },
+          "fontWeight": 600,
+          "textDecoration": "NONE",
+          "textCase": "ORIGINAL",
+          "lineHeight": {
+            "unit": "AUTO"
+          },
+          "letterSpacing": {
+            "unit": "PERCENT",
+            "value": 0
+          },
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:1:7"
+                }
+              }
+            }
+          ],
+          "textStyleId": "S:2f6943bece38d0f6e6d544220311512996c0b7c3,"
+        }
+      ]
+    }
+  ]
+}

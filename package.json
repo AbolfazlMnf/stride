@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "prisma generate && next dev",
     "build": "prisma generate && next build",
+    "vercel-build": "node scripts/vercel-build.mjs",
     "start": "next start",
     "lint": "eslint . --max-warnings 0",
     "typecheck": "prisma generate && next typegen && tsc --noEmit",
@@ -21,6 +22,9 @@
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.1",
+    "@fontsource/barlow-condensed": "^6.0.3",
+    "@fontsource/inter": "^6.0.3",
+    "@fontsource/space-grotesk": "^6.0.2",
     "@prisma/adapter-pg": "^7.0.0",
     "@prisma/client": "^7.0.0",
     "@vercel/blob": "^2.0.0",
